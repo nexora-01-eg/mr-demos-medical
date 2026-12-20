@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>احجز موعد أو اطلب عرض | عيادة أوس</title>
+<meta name="description" content="احجز موعد في مركز النيل الطبي أو اطلب عرض تجربة نظام عيادة أوس لعيادتك.">
+<meta name="theme-color" content="#0E7490">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230E7490'/><path d='M16 8v16M8 16h16' stroke='white' stroke-width='4' stroke-linecap='round'/></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      <span>عيادة أوس<small>Clinic OS</small></span>
+    </a>
+    <nav class="nav-links" aria-label="التنقل الرئيسي">
+      <a href="index.html#features">المميزات</a>
+      <a href="index.html#pricing">الأسعار</a>
+      <a href="doctors.html">الأطباء</a>
+      <a href="app.html">الديمو</a>
+    </nav>
+    <div class="nav-actions"><a class="btn btn-ghost btn-sm" href="index.html">الموقع</a></div>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container contact-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> بنرد في أقل من ساعة</span>
+      <h1 style="font-size:var(--step-3);margin-top:14px">احجز موعد، أو خلّينا نجهّز عيادتك</h1>
+      <p class="lead" style="margin-top:10px">اختار نوع الطلب: حجز موعد كمريض، أو عرض تجربة للنظام. الفورم بيتبعت للاستقبال على طول.</p>
+
+      <form class="form" style="margin-top:22px" onsubmit="event.preventDefault();this.querySelector('.form-ok').hidden=false;">
+        <div class="field">
+          <label for="type">نوع الطلب</label>
+          <select id="type" name="type">
+            <option>حجز موعد في العيادة</option>
+            <option>طلب تجربة نظام عيادة أوس</option>
+            <option>استفسار عن الأسعار</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">الاسم بالكامل</label>
+            <input id="name" name="name" type="text" placeholder="مثال: مريم عبد العال" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">رقم الموبايل</label>
+            <input id="phone" name="phone" type="tel" placeholder="01xxxxxxxxx" inputmode="tel" autocomplete="tel" required dir="ltr">
+            <span class="hint">هنبعت تأكيد الموعد على واتساب على الرقم ده.</span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="dept">التخصص</label>
+            <select id="dept" name="dept">
+              <option>باطنة وسكر</option>
+              <option>أطفال</option>
+              <option>جلدية وتجميل</option>
+              <option>أسنان</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="date">التاريخ المفضّل</label>
+            <input id="date" name="date" type="date">
+          </div>
+        </div>
+        <div class="field">
+          <label for="notes">ملاحظات (اختياري)</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="مثال: متابعة ضغط، أو عندي حساسية من البنسلين"></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">ابعت الطلب</button>
+        <p class="form-ok small" hidden style="color:var(--mint);font-weight:600">تم استلام طلبك. الاستقبال هيكلمك على نفس الرقم لتأكيد الميعاد.</p>
+      </form>
+    </div>
+
+    <aside>
+      <div class="card" style="display:grid;gap:18px">
+        <h3>مركز النيل الطبي</h3>
+        <div class="info-list">
+          <div class="info-item">
+            <span class="icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <div><b>العنوان</b><span>٢٧ شارع مصطفى النحاس، مدينة نصر، القاهرة — الدور الثالث</span></div>
+          </div>
+          <div class="info-item">
+            <span class="icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <div><b>الاستقبال</b><span dir="ltr">0100 023 4567 8</span></div>
+          </div>
+          <div class="info-item">
+            <span class="icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+            <div><b>مواعيد العمل</b><span>السبت – الخميس: ١٠ ص إلى ١٠ م · الجمعة: ٢ م إلى ٩ م</span></div>
+          </div>
+          <div class="info-item">
+            <span class="icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></svg></span>
+            <div><b>للاستفسارات</b><span>hello@clinic-os.eg</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:18px;background:var(--brand-soft);border-color:#C7E9F1">
+        <h3 style="font-size:1rem">بتدير عيادة؟</h3>
+        <p class="small" style="margin-top:6px">العرض بياخد ٢٠ دقيقة على زوم، وبنعرض عليك نقل بيانات عيادتك مجانًا.</p>
+        <a class="btn btn-primary btn-block btn-sm" style="margin-top:14px" href="app.html">شوف الديمو الأول</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-bottom" style="border:0;margin:0;padding:0">
+    <span>© 2026 عيادة أوس — ديمو عرض من Nexora. الفورم توضيحي ومش مربوط بسيرفر.</span>
+    <a href="index.html">رجوع للموقع</a>
+  </div>
+</footer>
+</body>
+</html>

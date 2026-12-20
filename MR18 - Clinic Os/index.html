@@ -1,28 +1,360 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Clinic OS - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#06b6d422;color:#06b6d4;border:1px solid #06b6d444;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادة أوس — نظام إدارة العيادات | مواعيد، ملفات مرضى، وفواتير في مكان واحد</title>
+<meta name="description" content="عيادة أوس نظام إدارة عيادات مصري: حجز مواعيد، ملف طبي إلكتروني، فواتير وتأمين، وتقارير يومية. يشتغل على الكمبيوتر والموبايل.">
+<meta name="theme-color" content="#0E7490">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230E7490'/><path d='M16 8v16M8 16h16' stroke='white' stroke-width='4' stroke-linecap='round'/></svg>">
 </head>
 <body>
-<div class="hero">
-<div class="badge">طبي</div>
-<h1>Clinic OS</h1>
-<p>نظام عيادات شامل</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
-</div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+      </span>
+      <span>عيادة أوس<small>Clinic OS</small></span>
+    </a>
+    <nav class="nav-links" aria-label="التنقل الرئيسي">
+      <a href="#features">المميزات</a>
+      <a href="#how">طريقة العمل</a>
+      <a href="#pricing">الأسعار</a>
+      <a href="doctors.html">الأطباء</a>
+      <a href="app.html">الديمو</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost btn-sm" href="contact.html">كلّمنا</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">جرّب ١٤ يوم مجانًا</a>
+      <button class="menu-toggle" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="القائمة">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#features">المميزات</a>
+    <a href="#how">طريقة العمل</a>
+    <a href="#pricing">الأسعار</a>
+    <a href="doctors.html">الأطباء</a>
+    <a href="app.html">الديمو التفاعلي</a>
+    <a href="contact.html">احجز عرض</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot"></span> الإصدار 3.2 — تكامل مع شركات التأمين</span>
+        <h1>عيادتك كلها في <span>شاشة واحدة</span>، من الحجز للتقرير.</h1>
+        <p class="lead">مواعيد المرضى، الملف الطبي، الفواتير، والتقارير اليومية — نظام واحد يشتغل على الكمبيوتر والموبايل، ويقلّل وقت الانتظار في الاستقبال ٤٠٪ في أول شهر.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="contact.html">ابدأ تجربة ١٤ يوم مجانًا
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l-7 7 7 7"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="app.html">شوف الديمو التفاعلي</a>
+        </div>
+        <div class="hero-proof">
+          <span class="avatars" aria-hidden="true"><span>ن</span><span>ش</span><span>أ</span><span>م</span></span>
+          <span><span class="stars" aria-label="تقييم 4.9 من 5">★★★★★</span> ٤٫٩ من ٥ — من ٢٤٠ عيادة في مصر</span>
+          <span>· من غير بطاقة بنكية</span>
+        </div>
+      </div>
+
+      <div class="mock" aria-label="نموذج من لوحة مواعيد اليوم">
+        <div class="mock-bar">
+          <span class="mock-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="mock-title">لوحة اليوم — د. هالة منصور · الأحد ٢١ ديسمبر</span>
+        </div>
+        <div class="mock-body">
+          <div class="mock-stats">
+            <div class="mock-stat"><b>٢٤</b><small>موعد اليوم</small></div>
+            <div class="mock-stat"><b>٦</b><small>في الانتظار</small></div>
+            <div class="mock-stat"><b>٣٢ د</b><small>متوسط الانتظار</small></div>
+          </div>
+          <div class="mock-row"><div><strong>مريم عبد العال</strong><span>10:30 ص · كشف أول</span></div><span class="tag tag-now">داخل دلوقتي</span></div>
+          <div class="mock-row"><div><strong>أحمد شوقي حسن</strong><span>10:50 ص · متابعة ضغط</span></div><span class="tag tag-wait">في الانتظار</span></div>
+          <div class="mock-row"><div><strong>سلمى فتحي</strong><span>11:10 ص · تحاليل</span></div><span class="tag tag-ok">تم الحجز</span></div>
+          <div class="mock-row"><div><strong>يوسف النجار</strong><span>11:30 ص · كشف أول</span></div><span class="tag tag-ok">تم الحجز</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container">
+      <p class="small muted center" style="margin-bottom:18px">بيشتغل في عيادات ومراكز في القاهرة والجيزة والإسكندرية</p>
+      <div class="logos">
+        <span>مركز النيل الطبي</span><span>عيادات الشفاء</span><span>مستشفى الأمل التخصصي</span>
+        <span>مركز ابن سينا</span><span>عيادات الحصاد</span><span>مركز صحتك</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--surface" id="features">
+    <div class="container">
+      <div style="max-width:640px;margin-bottom:34px">
+        <span class="eyebrow"><span class="dot"></span> المميزات</span>
+        <h2 style="margin-top:14px">كل حاجة بتحصل في العيادة، متسجّلة في مكان واحد</h2>
+        <p class="lead" style="margin-top:12px">من أول مكالمة الحجز لحد آخر تقرير شهري — من غير دفاتر ولا واتساب ولا ملفات إكسيل متفرّقة.</p>
+      </div>
+
+      <div class="bento">
+        <article class="card card--wide reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+          </div>
+          <h3>جدول مواعيد ذكي بيمنع التعارض</h3>
+          <p>الاستقبال يحجز في ثانيتين، والنظام يمنع حجزين في نفس الوقت، ويبعت للمريض تأكيد على واتساب مع تذكير قبل الموعد بساعة.</p>
+          <div class="feature-visual">
+            <div class="bar-line"><span>د. هالة</span><span class="bar"><i style="width:86%"></i></span><span>٢٤</span></div>
+            <div class="bar-line"><span>د. كريم</span><span class="bar"><i style="width:64%"></i></span><span>١٨</span></div>
+            <div class="bar-line"><span>د. نهى</span><span class="bar"><i style="width:71%"></i></span><span>٢٠</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon icon--mint" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h6M9 16h4"/></svg>
+          </div>
+          <h3>ملف طبي إلكتروني</h3>
+          <p>تاريخ المريض، الحساسية، الروشتات، ونتائج التحاليل — كلها في صفحة واحدة يفتحها الدكتور قبل ما المريض يدخل.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon icon--mint" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M7 15h4"/></svg>
+          </div>
+          <h3>فواتير وتأمين</h3>
+          <p>فاتورة بضغطة، خصم التأمين محسوب تلقائيًا، وإجمالي اليوم جاهز في آخر الشيفت من غير ما حد يجمع بإيده.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19V5M4 19h16"/><path d="M8 15l4-6 4 3 4-7"/></svg>
+          </div>
+          <h3>تقارير بتفهمها من غير محاسب</h3>
+          <p>إيراد اليوم، نسبة الحضور، أكتر الخدمات طلبًا، ومتوسط وقت الكشف — أرقام واضحة مش جداول معقّدة.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 4v6c0 4-3 6.5-7 8-4-1.5-7-4-7-8V7z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg>
+          </div>
+          <h3>صلاحيات وسجل</h3>
+          <p>كل موظف بيشوف اللي يخصه بس، وكل تعديل على ملف مريض مسجّل باسم صاحبه ووقته.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="container">
+      <div style="max-width:620px;margin-bottom:34px">
+        <span class="eyebrow"><span class="dot"></span> طريقة العمل</span>
+        <h2 style="margin-top:14px">من أول يوم، من غير تدريب أسبوع</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><h3>ننقل بياناتك</h3><p>ابعت لنا ملف المرضى والمواعيد القديم — فريقنا يدخّله ويتأكد إن كل حاجة في مكانها قبل ما تبدأ.</p></div>
+        <div class="step reveal"><h3>نظبّط الاستقبال</h3><p>ساعة واحدة تدريب على الحجز والدفع، وفيديو قصير بالعربي لكل شاشة، ورقم دعم بيرد في نفس اليوم.</p></div>
+        <div class="step reveal"><h3>تقيس الفرق</h3><p>بعد ٣٠ يوم بنبعتلك تقرير قبل/بعد: وقت الانتظار، عدد المرضى، والإيراد الشهري.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--ink">
+    <div class="container">
+      <div style="display:grid;gap:34px">
+        <div>
+          <h2>أرقام من عيادات شغالة على أوس</h2>
+          <p class="lead" style="margin-top:10px">متوسّطات محسوبة على 240 عيادة خلال آخر 6 شهور.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>٤٠٪</b><small>انخفاض في وقت انتظار المريض</small></div>
+          <div class="stat"><b>٢٢٪</b><small>زيادة في عدد المرضى الشهري</small></div>
+          <div class="stat"><b>٩٨٫٤٪</b><small>دقة في مطابقة فواتير التأمين</small></div>
+          <div class="stat"><b>٦ دقايق</b><small>متوسط وقت إدخال فاتورة اليوم</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--surface">
+    <div class="container">
+      <div style="max-width:620px;margin-bottom:34px">
+        <span class="eyebrow"><span class="dot"></span> آراء العيادات</span>
+        <h2 style="margin-top:14px">اللي بيشتغل عليه فعلًا كل يوم</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card quote reveal">
+          <p>«الاستقبال كان بيسجّل المواعيد في كشكول، وبنتصل بالمريض تاني عشان نأكد. بقى التأكيد يمشي لوحده، والوقت اللي كان بيضيع في التليفون رجع للعيادة.»</p>
+          <footer><span class="who">ه</span><div><b>د. هالة منصور</b>أخصائي باطنة — مدينة نصر</div></footer>
+        </article>
+        <article class="card quote reveal">
+          <p>«أكتر حاجة فرقت معايا الفواتير. قبل كده كنت بقعّد المحاسب يوم كامل في آخر الشهر، دلوقتي التقرير طالع جاهز ومطابق للتأمين.»</p>
+          <footer><span class="who">ك</span><div><b>د. كريم الشاذلي</b>مدير مركز الشفاء — الجيزة</div></footer>
+        </article>
+        <article class="card quote reveal">
+          <p>«الملف الطبي بيفتح قبل ما المريض يدخل، فبقيت فاكرة تاريخه كله من غير ما أسأله. ده لوحده غيّر شكل الكشف.»</p>
+          <footer><span class="who">ن</span><div><b>د. نهى عبد الرحمن</b>أطفال — سموحة، الإسكندرية</div></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="center" style="max-width:640px;margin:0 auto 34px">
+        <span class="eyebrow"><span class="dot"></span> الأسعار</span>
+        <h2 style="margin-top:14px">سعر واضح، من غير رسوم مخفية</h2>
+        <p class="lead" style="margin-top:12px">الأسعار بالجنيه المصري، لكل عيادة في الشهر. الإلغاء في أي وقت.</p>
+      </div>
+      <div class="pricing">
+        <article class="plan reveal">
+          <div><h3>طبيب واحد</h3><p class="small muted">لعيادة فردية</p></div>
+          <div class="price">٩٠٠ <small>ج.م / شهر</small></div>
+          <ul>
+            <li>مستخدمين ٢ (دكتور + استقبال)</li>
+            <li>مواعيد وملف طبي غير محدود</li>
+            <li>فواتير وتقارير أساسية</li>
+            <li>دعم على واتساب</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="contact.html">ابدأ التجربة</a>
+        </article>
+
+        <article class="plan plan--featured reveal">
+          <span class="plan-badge">الأكثر اختيارًا</span>
+          <div><h3>عيادة متعددة الأطباء</h3><p class="small muted">حتى ٦ أطباء و٣ غرف</p></div>
+          <div class="price">١٬٩٠٠ <small>ج.م / شهر</small></div>
+          <ul>
+            <li>مستخدمين ٨</li>
+            <li>تأكيد مواعيد تلقائي على واتساب</li>
+            <li>ربط شركات التأمين</li>
+            <li>تقارير الأطباء والإيرادات</li>
+            <li>دعم أولوية في نفس اليوم</li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="contact.html">ابدأ التجربة</a>
+        </article>
+
+        <article class="plan reveal">
+          <div><h3>مركز طبي</h3><p class="small muted">فروع متعددة</p></div>
+          <div class="price">٣٬٥٠٠ <small>ج.م / شهر</small></div>
+          <ul>
+            <li>مستخدمين غير محدودين</li>
+            <li>أكثر من فرع في حساب واحد</li>
+            <li>صلاحيات تفصيلية وسجل تدقيق</li>
+            <li>تقارير مالية مجمّعة</li>
+            <li>مدير حساب مخصص</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="contact.html">اطلب عرض</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--surface">
+    <div class="container">
+      <h2 class="center" style="margin-bottom:26px">أسئلة بتتكرر</h2>
+      <div class="faq">
+        <details open>
+          <summary>ينفع أشتغل عليه من الموبايل؟</summary>
+          <p>أيوه. النظام بيشتغل على المتصفح من أي جهاز، وفيه تطبيق للاستقبال على التابلت، وتطبيق للمريض يحجز منه ويشوف مواعيده.</p>
+        </details>
+        <details>
+          <summary>البيانات بتتخزن فين؟ ومين يقدر يشوفها؟</summary>
+          <p>البيانات متخزّنة على سيرفرات داخل مصر، ومشفّرة أثناء النقل والتخزين. كل مستخدم بيشوف اللي يخصه بس، وكل فتح أو تعديل على ملف مريض بيتسجّل في سجل التدقيق.</p>
+        </details>
+        <details>
+          <summary>بنشتغل مع شركات التأمين إزاي؟</summary>
+          <p>في الخطة المتوسطة والكبيرة، بنربط قائمة الشركات المتعاقد معاها، وبتتحسب نسبة تحمّل المريض تلقائيًا وقت الفاتورة، وبنطلّع كشف شهري لكل شركة.</p>
+        </details>
+        <details>
+          <summary>لو النت قطع في العيادة؟</summary>
+          <p>شاشة الاستقبال بتكمّل حجز وتسجيل زيارات في وضع أوفلاين، وأول ما النت يرجع البيانات بتتزامن لوحدها من غير تكرار.</p>
+        </details>
+        <details>
+          <summary>فيه تدريب للفريق؟</summary>
+          <p>ساعة تدريب أونلاين مع فريقنا ضمن أي خطة، وفيديوهات قصيرة بالعربي لكل شاشة، ودعم على واتساب من ٩ ص لـ ٩ م.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-band">
+        <span class="eyebrow" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.2);color:#DFF3F7"><span class="dot"></span> عرض ديسمبر</span>
+        <h2>جرّب عيادة أوس ١٤ يوم على عيادتك الحقيقية</h2>
+        <p>من غير بطاقة بنكية، ومن غير ما توقف شغلك. إحنا بننقل بياناتك، وإنت بتقارن.</p>
+        <div class="hero-cta">
+          <a class="btn btn-mint" href="contact.html">احجز عرض ٢٠ دقيقة</a>
+          <a class="btn btn-ghost" href="app.html" style="background:transparent;border-color:rgba(255,255,255,.35);color:#fff">شوف الديمو</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" style="color:#fff">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </span>
+          <span style="color:#fff">عيادة أوس<small style="color:#8FB7C3">Clinic OS</small></span>
+        </a>
+        <p style="margin-top:14px;max-width:34ch">نظام إدارة عيادات مصري، بيبسّط يوم الاستقبال ويخلي أرقام العيادة واضحة لصاحبها.</p>
+      </div>
+      <div>
+        <h4>المنتج</h4>
+        <a href="#features">المميزات</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="app.html">الديمو التفاعلي</a>
+      </div>
+      <div>
+        <h4>العيادة</h4>
+        <a href="doctors.html">الأطباء</a>
+        <a href="contact.html">احجز موعد</a>
+        <a href="contact.html">اطلب عرض</a>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <a href="tel:+2010002345678" dir="ltr">0100 023 4567 8</a>
+        <a href="mailto:hello@clinic-os.eg">hello@clinic-os.eg</a>
+        <p>٢٧ شارع مصطفى النحاس، مدينة نصر، القاهرة</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 عيادة أوس — ديمو عرض من Nexora. البيانات والأسماء توضيحية.</span>
+      <span>صُنع في القاهرة</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'),menu=document.getElementById('mobileMenu');
+  if(btn&&menu){btn.addEventListener('click',function(){
+    var open=menu.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('is-open');btn.setAttribute('aria-expanded','false');}});}
+  var items=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    items.forEach(function(el){el.classList.add('is-in')});return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('is-in');io.unobserve(en.target);}});
+  },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  items.forEach(function(el){io.observe(el)});
+})();
+</script>
 </body>
 </html>

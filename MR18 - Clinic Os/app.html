@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الديمو التفاعلي — لوحة اليوم | عيادة أوس</title>
+<meta name="description" content="شوف شكل لوحة مواعيد اليوم في نظام عيادة أوس: قائمة الانتظار، مؤشرات اليوم، الفواتير، وتقرير الأسبوع.">
+<meta name="theme-color" content="#0E7490">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230E7490'/><path d='M16 8v16M8 16h16' stroke='white' stroke-width='4' stroke-linecap='round'/></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+      <span>عيادة أوس<small>Clinic OS</small></span>
+    </a>
+    <nav class="nav-links" aria-label="التنقل الرئيسي">
+      <a href="index.html#features">المميزات</a>
+      <a href="index.html#pricing">الأسعار</a>
+      <a href="doctors.html">الأطباء</a>
+      <a href="app.html" aria-current="page">الديمو</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost btn-sm" href="contact.html">احجز موعد</a>
+      <a class="btn btn-primary btn-sm" href="index.html">رجوع للموقع</a>
+    </div>
+  </div>
+</header>
+
+<main class="section section--tight">
+  <div class="container">
+    <div style="margin-bottom:22px">
+      <span class="eyebrow"><span class="dot"></span> ديمو تفاعلي — بيانات توضيحية</span>
+      <h1 style="font-size:var(--step-3);margin-top:12px">لوحة اليوم في عيادة أوس</h1>
+      <p class="lead" style="margin-top:8px">ده الشكل اللي بيشوفه الاستقبال والدكتور أول ما يفتحوا النظام. كل الأرقام هنا من يوم شغل حقيقي في مركز النيل الطبي.</p>
+    </div>
+
+    <div class="app-shell">
+      <aside class="app-side">
+        <nav aria-label="أقسام النظام">
+          <a href="app.html" aria-current="true">لوحة اليوم</a>
+          <a href="app.html#schedule">المواعيد</a>
+          <a href="app.html#queue">قائمة الانتظار</a>
+          <a href="app.html#invoices">الفواتير</a>
+          <a href="app.html#report">تقرير الأسبوع</a>
+        </nav>
+      </aside>
+
+      <div class="app-main">
+        <div class="kpis">
+          <div class="kpi"><small>مواعيد النهارده</small><b>٢٤</b><span class="delta">+٣ عن أمس</span></div>
+          <div class="kpi"><small>مرضى حاضرين</small><b>١٧</b><span class="delta">٧١٪ من الجدول</span></div>
+          <div class="kpi"><small>إيراد الشيفت</small><b>٦٬٤٥٠ <span class="small">ج.م</span></b><span class="delta">+١٢٪ عن المتوسط</span></div>
+          <div class="kpi"><small>متوسط الانتظار</small><b>٣٢ <span class="small">دقيقة</span></b><span class="delta down">+٤ دقايق</span></div>
+        </div>
+
+        <section class="panel" id="schedule">
+          <div class="panel-head">
+            <h3>جدول مواعيد اليوم — د. هالة منصور</h3>
+            <span class="tag tag-now">٦ في الانتظار</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>الوقت</th><th>المريض</th><th>نوع الزيارة</th><th>التأمين</th><th>الحالة</th></tr></thead>
+              <tbody>
+                <tr><td>10:00 ص</td><td>عمرو عبد الله</td><td>كشف أول</td><td>مصر للتأمين</td><td><span class="tag tag-ok">تمت</span></td></tr>
+                <tr><td>10:30 ص</td><td>مريم عبد العال</td><td>كشف أول</td><td>بدون</td><td><span class="tag tag-now">داخل دلوقتي</span></td></tr>
+                <tr><td>10:50 ص</td><td>أحمد شوقي حسن</td><td>متابعة ضغط</td><td>الأهلي للتأمين</td><td><span class="tag tag-wait">في الانتظار</span></td></tr>
+                <tr><td>11:10 ص</td><td>سلمى فتحي</td><td>مراجعة تحاليل</td><td>بدون</td><td><span class="tag tag-ok">مؤكد</span></td></tr>
+                <tr><td>11:30 ص</td><td>يوسف النجار</td><td>كشف أول</td><td>مصر للتأمين</td><td><span class="tag tag-ok">مؤكد</span></td></tr>
+                <tr><td>11:50 ص</td><td>هدى سالم</td><td>متابعة سكر</td><td>بدون</td><td><span class="tag tag-wait">لم يؤكد</span></td></tr>
+                <tr><td>12:10 م</td><td>طارق الجندي</td><td>استشارة نتائج أشعة</td><td>أليانز</td><td><span class="tag tag-ok">مؤكد</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="grid grid-2" style="align-items:start">
+          <section class="panel" id="queue">
+            <div class="panel-head"><h3>قائمة الانتظار</h3><span class="small muted">الأحدث فوق</span></div>
+            <div class="queue">
+              <div class="queue-item"><div><b>أحمد شوقي حسن</b><small>10:50 ص · انتظر ١٤ دقيقة</small></div><span class="tag tag-wait">دور ١</span></div>
+              <div class="queue-item"><div><b>هدى سالم</b><small>11:50 ص · وصلت بدري</small></div><span class="tag tag-ok">دور ٢</span></div>
+              <div class="queue-item"><div><b>منى إبراهيم</b><small>بدون موعد · كشف عاجل</small></div><span class="tag tag-now">عاجل</span></div>
+            </div>
+          </section>
+
+          <section class="panel" id="invoices">
+            <div class="panel-head"><h3>آخر الفواتير</h3><a class="small" href="#invoices" style="color:var(--brand)">الكل</a></div>
+            <div class="queue">
+              <div class="queue-item"><div><b>#INV-2481 · عمرو عبد الله</b><small>كشف + رسم قلب</small></div><span class="small">٤٥٠ ج.م</span></div>
+              <div class="queue-item"><div><b>#INV-2480 · سلمى فتحي</b><small>استشارة</small></div><span class="small">٣٠٠ ج.م</span></div>
+              <div class="queue-item"><div><b>#INV-2479 · يوسف النجار</b><small>كشف + تحاليل</small></div><span class="small">٦٢٠ ج.م</span></div>
+            </div>
+          </section>
+        </div>
+
+        <section class="panel chart-wrap" id="report">
+          <div class="panel-head"><h3>عدد المرضى آخر ٧ أيام</h3><span class="small muted">متوسط ١٩ مريض / يوم</span></div>
+          <div class="chart" role="img" aria-label="رسم بياني: ١٤، ١٩، ٢٢، ١٨، ٢٤، ٢٦، ٢٤ مريض من الأحد للسبت">
+            <div style="height:52%"><span>الأحد</span></div>
+            <div style="height:70%"><span>الاتنين</span></div>
+            <div style="height:82%"><span>التلات</span></div>
+            <div style="height:66%"><span>الأربع</span></div>
+            <div style="height:90%"><span>الخميس</span></div>
+            <div style="height:97%"><span>الجمعة</span></div>
+            <div style="height:88%"><span>السبت</span></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-bottom" style="border:0;margin:0;padding:0">
+    <span>© 2026 عيادة أوس — ديمو عرض من Nexora. البيانات توضيحية.</span>
+    <a href="index.html">رجوع للموقع</a>
+  </div>
+</footer>
+</body>
+</html>
