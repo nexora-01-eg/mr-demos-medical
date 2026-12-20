@@ -1,28 +1,14 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Medcore Hospital - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#06b6d422;color:#06b6d4;border:1px solid #06b6d444;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الرئيسية — Medcore</title>
+<meta name="description" content="المستشفى كله على شاشة واحدة">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="hero">
-<div class="badge">طبي</div>
-<h1>Medcore Hospital</h1>
-<p>مستشفى ميد كور</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
-</div>
-</body>
-</html>
+<div class="app"><aside class="side"><a class="brand" href="index.html"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v17M15 9h4a1 1 0 0 1 1 1v11M8 7h3M8 11h3M8 15h3"/></svg></span><span>Medcore<small>إدارة مستشفى</small></span></a><nav><a href="index.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v12H3zM8 21h8M12 15v6"/></svg><span>لوحة المستشفى</span></a><a href="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5zM3.3 7.3 12 12l8.7-4.7M12 22V12"/></svg><span>الأسرّة</span></a><a href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><span>العمليات</span></a><a href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><span>المخزون</span></a></nav><div class="foot">كورنيش النيل، المعادي، القاهرة<br>0100 555 1200</div></aside><div class="main"><div class="top"><h1>Medcore · الرئيسية</h1><div class="right"><span class="chip">إدارة مستشفى</span><span class="av">م</span></div></div><div class="body"><div class="tabs" style="margin-bottom:18px"><a href="index.html" aria-current="page">الرئيسية</a><a href="services.html">الأسرّة</a><a href="about.html">العمليات</a><a href="contact.html">المخزون</a></div><div class="kpis"><div class="kpi"><span>إشغال الأسرّة</span><b>٨٤%</b><i class="up">١٦٨ من ٢٠٠</i></div><div class="kpi"><span>العناية المركزة</span><b>٩٢%</b><i class="up">٢٣ من ٢٥</i></div><div class="kpi"><span>انتظار الطوارئ</span><b>١٤ دقيقة</b><i class="up">متوسط</i></div><div class="kpi"><span>عمليات اليوم</span><b>٢٢</b><i class="up">٣ في الطابور</i></div></div><div class="panel"><div class="panel-hd"><b>النشاط</b><span class="tiny">تحديث لحظي</span></div><div class="chart"><div style="height:57%"><b>٦ص</b></div><div style="height:86%"><b>٩ص</b></div><div style="height:100%"><b>١٢م</b></div><div style="height:93%"><b>٣م</b></div><div style="height:80%"><b>٦م</b></div><div style="height:73%"><b>٩م</b></div><div style="height:53%"><b>١٢ص</b></div></div><div style="height:22px"></div></div><div class="panel"><div class="panel-hd"><b>إشغال الأقسام</b></div><div class="bars"><div class="bar"><span><b>العناية المركزة</b><b>٢٣/٢٥</b></span><i><b style="width:23%"></b></i></div><div class="bar"><span><b>الباطنة</b><b>٤٨/٥٦</b></span><i><b style="width:48%"></b></i></div><div class="bar"><span><b>الجراحة</b><b>٣٤/٤٠</b></span><i><b style="width:34%"></b></i></div><div class="bar"><span><b>الأطفال</b><b>٢٢/٣٠</b></span><i><b style="width:22%"></b></i></div></div></div><div class="panel"><div class="panel-hd"><b>الأرقام الأساسية</b></div><div class="stats"><div><b>٢٠٠</b><span>سرير</span></div><div><b>١٢</b><span>غرفة عمليات</span></div><div><b>٣٤ ألف</b><span>زيارة طوارئ/سنة</span></div><div><b>٩٦%</b><span>رضا المرضى</span></div></div></div><div class="panel"><div class="panel-hd"><b>الخدمات والإجراءات</b><a class="tiny" href="services.html">التفاصيل</a></div><div class="grid g3"><article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v12H3zM8 21h8M12 15v6"/></svg></span><h3>غرف العناية</h3><p>٢٥ سرير عناية بمراقبة مركزية.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><h3>الطوارئ</h3><p>١٤ دقيقة متوسط انتظار على مدار اليوم.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><h3>الأقسام الداخلية</h3><p>٧ أقسام بأسرة خاصة ومشتركة.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5zM3.3 7.3 12 12l8.7-4.7M12 22V12"/></svg></span><h3>المخزون الطبي</h3><p>تنبيه قبل نهاية المستلزمات بـ١٠ أيام.</p></article></div></div></div></div></div></body></html>
