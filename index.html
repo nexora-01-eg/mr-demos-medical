@@ -1,28 +1,65 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vitalis Telemed - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ديموهات طبية | 23 موقع جاهز للعرض</title>
+<meta name="description" content="مواقع وعيادات وتطبيقات صحية — كلها مواقع كاملة جاهزة للعرض. 23 موقع كامل عربي RTL — كل فولدر موقع مستقل بلينك شغال.">
+<meta name="theme-color" content="#0c0c0e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#06b6d422;color:#06b6d4;border:1px solid #06b6d444;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
+:root{--bg:#0c0c0e;--surface:#141417;--line:#26262b;--cream:#f4efe4;--dim:#a49f94;--gold:#c8a86a;--gold-soft:#1f1a12}
+body{background:var(--bg);color:var(--cream);font-family:'Cairo',system-ui,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,calc(100% - 2.4rem));margin-inline:auto}
+header{padding-block:clamp(2.6rem,6vw,4.6rem) 2rem;border-block-end:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:'Alexandria',sans-serif;font-weight:700;font-size:1.05rem}
+.brand .mark{width:36px;height:36px;border-radius:10px;background:var(--gold);color:#151009;display:grid;place-items:center;font-size:1rem}
+h1{font-family:'Alexandria',sans-serif;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.3;margin-block-start:1.6rem;max-width:24ch}
+.sub{color:var(--dim);margin-block-start:1rem;max-width:60ch}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;margin-block-start:1.6rem;font-size:.86rem;color:var(--dim)}
+.meta b{color:var(--cream)}
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;margin-block-start:1.8rem;align-items:center}
+input[type=search]{background:var(--surface);border:1px solid var(--line);color:var(--cream);border-radius:10px;padding:.75rem 1rem;font:inherit;font-size:.92rem;min-width:min(320px,100%)}
+input[type=search]:focus{outline:none;border-color:var(--gold)}
+.pill{font-size:.8rem;color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:.35rem .8rem}
+h2.grp{font-family:'Alexandria',sans-serif;font-size:1.15rem;margin-block:2.4rem .2rem;display:flex;align-items:center;gap:.7rem}
+h2.grp span{font-family:'Cairo',sans-serif;font-size:.78rem;color:var(--dim);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-block-start:1.1rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;transition:border-color .18s ease,transform .18s ease}
+.card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.card .num{font-family:'Alexandria',sans-serif;font-size:.72rem;color:var(--gold);letter-spacing:0}
+.card .nm{font-family:'Alexandria',sans-serif;font-size:1rem;line-height:1.45}
+.card .ds{font-size:.85rem;color:var(--dim);flex:1}
+.card .go{font-size:.82rem;color:var(--gold);margin-block-start:.5rem}
+.empty{display:none;color:var(--dim);padding-block:2rem;font-size:.9rem}
+footer{border-block-start:1px solid var(--line);margin-block-start:3rem;padding-block:1.8rem;font-size:.82rem;color:var(--dim);display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}h1{font-size:1.7rem}.wrap{width:calc(100% - 1.6rem)}}
 </style>
 </head>
 <body>
-<div class="hero">
-<div class="badge">طبي</div>
-<h1>Vitalis Telemed</h1>
-<p>فيتاليس طب عن بُعد</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
-</div>
+<header><div class="wrap">
+<div class="brand"><span class="mark">M</span><span>ديموهات طبية</span></div>
+<h1>23 موقع كامل… كل واحد بلينكه</h1>
+<p class="sub">مواقع وعيادات وتطبيقات صحية — كلها مواقع كاملة جاهزة للعرض. اضغط على أي كارت وهيفتح الموقع الحقيقي على GitHub Pages.</p>
+<div class="meta"><span><b>23</b> موقع</span><span>عربي RTL</span><span>موبايل + ديسكتوب</span><span>Nexora</span></div>
+<div class="tools"><input id="q" type="search" placeholder="ابحث باسم الديمو أو المجال"><span class="pill">العدد الإجمالي: 23</span></div>
+</div></header>
+<main class="wrap">
+<div class="grid"><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR111%20-%20Wren%20Clinic%20Landing/" data-s="Wren Clinic Landing رعاية أولية تسمعك قبل ما تكتب الروشتة"><span class="num">MR111</span><span class="nm">Wren Clinic Landing</span><span class="ds">رعاية أولية تسمعك قبل ما تكتب الروشتة</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR14%20-%20Auravita%20Patient%20Portal/" data-s="Auravita Patient Portal ملفك الطبي في مكان واحد"><span class="num">MR14</span><span class="nm">Auravita Patient Portal</span><span class="ds">ملفك الطبي في مكان واحد</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR18%20-%20Clinic%20Os/" data-s="Clinic Os عيادة أوس نظام إدارة عيادات مصري: حجز مواعيد، ملف طبي إلكتروني، فواتير وتأمين، وتقارير يومية. يشتغل على…"><span class="num">MR18</span><span class="nm">Clinic Os</span><span class="ds">عيادة أوس نظام إدارة عيادات مصري: حجز مواعيد، ملف طبي إلكتروني، فواتير وتأمين، وتقارير يومية. يشتغل على…</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR26%20-%20Doctor%20Demos/" data-s="Doctor Demos لاقي الدكتور المناسب في دقيقتين"><span class="num">MR26</span><span class="nm">Doctor Demos</span><span class="ds">لاقي الدكتور المناسب في دقيقتين</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR31%20-%20Enamel%20Dental%20Dashboard/" data-s="Enamel Dental Dashboard عيادة الأسنان على شاشة واحدة"><span class="num">MR31</span><span class="nm">Enamel Dental Dashboard</span><span class="ds">عيادة الأسنان على شاشة واحدة</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR32%20-%20Eyadaty%20Solo%20Practice/" data-s="Eyadaty Solo Practice عينك عند دكتور بيعرف ملفك من سنين"><span class="num">MR32</span><span class="nm">Eyadaty Solo Practice</span><span class="ds">عينك عند دكتور بيعرف ملفك من سنين</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR38%20-%20Froui%20Clinic%20Saas/" data-s="Froui Clinic Saas عيادتك كلها على منصة واحدة"><span class="num">MR38</span><span class="nm">Froui Clinic Saas</span><span class="ds">عيادتك كلها على منصة واحدة</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR4%20-%20Al%20Attar%20Pharmacy%20Dashboard/" data-s="Al Attar Pharmacy Dashboard مخزون الصيدلية من غير مفاجآت"><span class="num">MR4</span><span class="nm">Al Attar Pharmacy Dashboard</span><span class="ds">مخزون الصيدلية من غير مفاجآت</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR40%20-%20Haraka%20Physio%20App/" data-s="Haraka Physio App تمارينك في جيبك، وتقدمك بالأرقام"><span class="num">MR40</span><span class="nm">Haraka Physio App</span><span class="ds">تمارينك في جيبك، وتقدمك بالأرقام</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR45%20-%20Lamha%20Optician%20App/" data-s="Lamha Optician App نظارة على مقاسك، من غير ما تخرج من البيت"><span class="num">MR45</span><span class="nm">Lamha Optician App</span><span class="ds">نظارة على مقاسك، من غير ما تخرج من البيت</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR5%20-%20Alief%20Vet%20Clinic/" data-s="Alief Vet Clinic علاج بيطري هادي لحيوانك"><span class="num">MR5</span><span class="nm">Alief Vet Clinic</span><span class="ds">علاج بيطري هادي لحيوانك</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR55%20-%20Medcore%20Hospital%20Dashboard/" data-s="Medcore Hospital Dashboard المستشفى كله على شاشة واحدة"><span class="num">MR55</span><span class="nm">Medcore Hospital Dashboard</span><span class="ds">المستشفى كله على شاشة واحدة</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR56%20-%20Medflow%20Booking%20Platform/" data-s="Medflow Booking Platform احجز عند الدكتور في ٣٠ ثانية"><span class="num">MR56</span><span class="nm">Medflow Booking Platform</span><span class="ds">احجز عند الدكتور في ٣٠ ثانية</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR57%20-%20Medical%20Bi%20Platform/" data-s="Medical Bi Platform أرقام المستشفى في تقرير واحد"><span class="num">MR57</span><span class="nm">Medical Bi Platform</span><span class="ds">أرقام المستشفى في تقرير واحد</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR58%20-%20Medical%20Crm%20Platform/" data-s="Medical Crm Platform كل مريض ليه رحلة واضحة"><span class="num">MR58</span><span class="nm">Medical Crm Platform</span><span class="ds">كل مريض ليه رحلة واضحة</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR6%20-%20Apotheca%20Pharmacy%20Pos/" data-s="Apotheca Pharmacy Pos كاشير صيدلية يفهم الدوا"><span class="num">MR6</span><span class="nm">Apotheca Pharmacy Pos</span><span class="ds">كاشير صيدلية يفهم الدوا</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR60%20-%20Meridian%20Diagnostics/" data-s="Meridian Diagnostics نتيجة تحليلك في ٤ ساعات"><span class="num">MR60</span><span class="nm">Meridian Diagnostics</span><span class="ds">نتيجة تحليلك في ٤ ساعات</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR61%20-%20Meridian%20Health/" data-s="Meridian Health مجموعة طبية واحدة، ملف واحد"><span class="num">MR61</span><span class="nm">Meridian Health</span><span class="ds">مجموعة طبية واحدة، ملف واحد</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR75%20-%20Nilecare%20Claims%20Portal/" data-s="Nilecare Claims Portal مطالبات التأمين من غير ورق"><span class="num">MR75</span><span class="nm">Nilecare Claims Portal</span><span class="ds">مطالبات التأمين من غير ورق</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR81%20-%20Pulse%20Icu%20Monitoring/" data-s="Pulse Icu Monitoring كل نبضة على شاشة واحدة"><span class="num">MR81</span><span class="nm">Pulse Icu Monitoring</span><span class="ds">كل نبضة على شاشة واحدة</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR85%20-%20Rafiq%20Veterinary%20Clinic/" data-s="Rafiq Veterinary Clinic رفيق لكل حيوان، من أول كشف لآخر متابعة"><span class="num">MR85</span><span class="nm">Rafiq Veterinary Clinic</span><span class="ds">رفيق لكل حيوان، من أول كشف لآخر متابعة</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR93%20-%20Shifaa%20Pharmacy/" data-s="Shifaa Pharmacy الدوا لباب البيت في ساعة"><span class="num">MR93</span><span class="nm">Shifaa Pharmacy</span><span class="ds">الدوا لباب البيت في ساعة</span><span class="go">افتح الموقع ←</span></a><a class="card" href="https://nexora-01-eg.github.io/mr-demos-medical/MR99%20-%20Tawazun%20Nutrition%20App/" data-s="Tawazun Nutrition App أكل يناسب جسمك ووقتك"><span class="num">MR99</span><span class="nm">Tawazun Nutrition App</span><span class="ds">أكل يناسب جسمك ووقتك</span><span class="go">افتح الموقع ←</span></a></div>
+<p class="empty" id="empty">مفيش نتائج بالاسم ده.</p>
+</main>
+<footer class="wrap"><span>© 2026 ديموهات طبية — كل الحقوق محفوظة.</span><span>صفحة عرض توضيحية — تصميم Nexora</span></footer>
+<script>
+(function(){var q=document.getElementById('q'),cards=[].slice.call(document.querySelectorAll('.card')),empty=document.getElementById('empty');
+q.addEventListener('input',function(){var v=q.value.trim();var shown=0;
+cards.forEach(function(c){var hit=!v||c.dataset.s.indexOf(v)>-1;c.style.display=hit?'':'none';if(hit)shown++;});
+document.querySelectorAll('h2.grp').forEach(function(h){var g=h.nextElementSibling,any=[].slice.call(g.children).some(function(c){return c.style.display!=='none'});h.style.display=any?'':'none';});
+empty.style.display=shown?'none':'block';});})();
+</script>
 </body>
 </html>
